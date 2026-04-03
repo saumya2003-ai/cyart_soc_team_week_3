@@ -1,0 +1,1 @@
+Threat hunting identified abnormal login activity using valid accounts, mapped to MITRE T1078. Non-system accounts showed unusual access patterns, indicating possible credential compromise. Further investigation confirmed suspicious behavior, reinforcing the importance of monitoring authentication logs and applying behavioral analytics in SOC operations.

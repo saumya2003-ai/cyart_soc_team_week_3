@@ -1,0 +1,3 @@
+Rule: Detect High Data Transfer
+Condition: bytes_out > 1MB within 1 minute
+Action: Generate alert "Possible Data Exfiltration"

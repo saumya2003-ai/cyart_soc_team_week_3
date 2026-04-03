@@ -1,0 +1,1 @@
+The suspicious IP was analyzed using VirusTotal and OTX. It showed associations with malicious PowerShell activity and known attacker infrastructure. The reputation confirmed high risk, validating the alert as a true positive. Immediate containment and blocking of the IP were recommended to prevent further compromise.

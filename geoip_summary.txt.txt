@@ -1,0 +1,1 @@
+GeoIP enrichment revealed that the suspicious IP originated from an unusual geographic region not associated with normal user activity. This added context helped identify the anomaly as potentially malicious. Enrichment improves detection accuracy and reduces false positives by providing additional intelligence to analysts during investigations.
